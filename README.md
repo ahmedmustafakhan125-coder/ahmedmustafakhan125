@@ -1,6 +1,6 @@
 <!-- ============ HEADER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,50:0B3D2E,100:00E5A0&height=200&section=header&text=Ahmed%20Mustafa&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Founder%20%26%20Lead%20AI%20Engineer%20%40%20Noxyra%20AI&descSize=18&descAlignY=58" width="100%" alt="header"/>
+  <img src="./header.svg" width="100%" alt="Ahmed Mustafa · Founder & Lead AI Engineer @ Noxyra AI"/>
 </p>
 
 <p align="center">
@@ -119,5 +119,5 @@ web3:           [solana dApps, DeFi protocols, token launch platforms]
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5A0,50:0B3D2E,100:111111&height=120&section=footer" width="100%" alt="footer"/>
+  <img src="./footer.svg" width="100%" alt="footer"/>
 </p>
